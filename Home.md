@@ -1,1 +1,1 @@
-Welcome to the guice-validator wiki!
+* [Using with guice 3](https://github.com/xvik/guice-validator/wiki/Guice-3)
