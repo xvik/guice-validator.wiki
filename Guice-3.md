@@ -7,6 +7,7 @@ Maven:
   <artifactId>guice-validator</artifactId>
   <version>1.1.0</version>
   <exclusions>
+    <!-- exclude guice 4 -->
     <exclude>
       <groupId>com.google.inject</groupId>
       <artifactId>guice</artifactId>
