@@ -27,7 +27,7 @@ Maven:
 <dependency>
   <groupId>org.hibernate</groupId>
   <artifactId>hibernate-validator</artifactId>
-  <version>5.2.1.Final</version>
+  <version>5.2.2.Final</version>
 </dependency>
 <dependency>
   <groupId>org.glassfish.web</groupId>
